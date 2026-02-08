@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: radial-gradient(circle at top, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", sans-serif;
+        overflow: hidden;
+        color: #fff;
+    }
+
+    .card {
+        background: rgba(0,0,0,0.35);
+        padding: 45px;
+        border-radius: 25px;
+        max-width: 550px;
+        text-align: center;
+        box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        font-size: 2.6rem;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+        font-weight: 500;
+        margin-bottom: 20px;
+        color: #ffe6eb;
+    }
+
+    p {
+        font-size: 1.1rem;
+        line-height: 1.7;
+    }
+
+    .hearts {
+        font-size: 2.2rem;
+        margin: 20px 0;
+        animation: pulse 1.2s infinite;
+    }
+
+    .flowers {
+        font-size: 1.8rem;
+        margin-top: 10px;
+    }
+
+    .date {
+        margin-top: 25px;
+        font-size: 1rem;
+        opacity: 0.9;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.25); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(40px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating hearts & flowers */
+    span.float {
+        position: absolute;
+        bottom: -50px;
+        animation: floatUp linear infinite;
+        font-size: 1.5rem;
+        opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+        from {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        to {
+            transform: translateY(-120vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy Birthday My Love ❤️</h1>
+    <h2>Happy 20th Birthday, Irish 🎂</h2>
+
+    <p>
+        My sweetheart,<br><br>
+        Many many returns of the day 💖<br>
+        You are the most beautiful part of my life,
+        my smile, my peace, my everything.
+        <br><br>
+        I’m grateful for every moment with you,
+        and I promise to love you more with every passing year.
+    </p>
+
+    <div class="hearts">💖 💕 💗</div>
+    <div class="flowers">🌸 🌹 🌷 🌼</div>
+
+    <div class="date">
+        09 · 02 · 2026<br>
+        Forever yours ❤️
+    </div>
+</div>
+
+<script>
+    const emojis = ["💖","💕","🌸","🌹","🌷","💗"];
+    for (let i = 0; i < 25; i++) {
+        const span = document.createElement("span");
+        span.className = "float";
+        span.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+        span.style.left = Math.random() * 100 + "vw";
+        span.style.animationDuration = 6 + Math.random() * 6 + "s";
+        document.body.appendChild(span);
+    }
+</script>
+
+</body>
+</html>
